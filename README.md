@@ -4,16 +4,24 @@ Homebrew formulae for [@mberwanger](https://github.com/mberwanger)'s tools.
 
 ## Install
 
-```bash
-brew tap mberwanger/tap
-brew install quartermaster
-```
-
-Or in one step, without tapping first:
+Homebrew will not load a formula from a third-party tap until you say you trust
+it, so this is two commands rather than one:
 
 ```bash
+brew trust mberwanger/tap
 brew install mberwanger/tap/quartermaster
 ```
+
+Trusting the tap covers anything added to it later. To trust one formula and
+nothing else:
+
+```bash
+brew trust --formula mberwanger/tap/quartermaster
+```
+
+Trusted entries are recorded in `~/.homebrew/trust.json`. Without one of those
+commands the install stops with *"Refusing to load formula ... from untrusted
+tap"*, which is Homebrew working as intended rather than anything wrong here.
 
 ## What is here
 
