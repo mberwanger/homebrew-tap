@@ -5,13 +5,13 @@
 class Quartermaster < Formula
   desc "Quartermaster - materialize a knowledge bundle into a repository"
   homepage "https://github.com/mberwanger/quartermaster"
-  version "0.2.1"
+  version "0.2.2"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/mberwanger/quartermaster/releases/download/v0.2.1/quartermaster-v0.2.1_darwin_x86_64.tar.gz"
-      sha256 "26435181283e26fdc6836c96d0a49b760513111eccfc69a8fce335ea079664a5"
+      url "https://github.com/mberwanger/quartermaster/releases/download/v0.2.2/quartermaster-v0.2.2_darwin_x86_64.tar.gz"
+      sha256 "fd6e5abb8029c1f2577a2b94901e672a7bd66997898fb2d4a75b9fe617b5080f"
 
       define_method(:install) do
         bin.install "qm"
@@ -21,8 +21,8 @@ class Quartermaster < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/mberwanger/quartermaster/releases/download/v0.2.1/quartermaster-v0.2.1_darwin_arm64.tar.gz"
-      sha256 "924c25b56900f3cb863755b4687c4405ea361dc18f427d8a4fb9054949cdfec2"
+      url "https://github.com/mberwanger/quartermaster/releases/download/v0.2.2/quartermaster-v0.2.2_darwin_arm64.tar.gz"
+      sha256 "b45563fc9b3c6ba1465e2a1f19e92eccfa91f9d0c00eaf4c9b07047400a08064"
 
       define_method(:install) do
         bin.install "qm"
@@ -35,8 +35,8 @@ class Quartermaster < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mberwanger/quartermaster/releases/download/v0.2.1/quartermaster-v0.2.1_linux_x86_64.tar.gz"
-      sha256 "e5647e93b844d87d464e6108a04ddf1627554633179b541eb3a94aa6e32d1295"
+      url "https://github.com/mberwanger/quartermaster/releases/download/v0.2.2/quartermaster-v0.2.2_linux_x86_64.tar.gz"
+      sha256 "9dcd6b18b16bed0cd1eef55b84bf26f9f625c18187cbff433bcab9d7a1308c66"
       define_method(:install) do
         bin.install "qm"
         bash_completion.install "completions/qm.bash" => "qm"
@@ -45,8 +45,8 @@ class Quartermaster < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mberwanger/quartermaster/releases/download/v0.2.1/quartermaster-v0.2.1_linux_arm64.tar.gz"
-      sha256 "2052388493b00bdcc7ea115d7f6e7062e530179857b3d43435e8f660ebc6ccad"
+      url "https://github.com/mberwanger/quartermaster/releases/download/v0.2.2/quartermaster-v0.2.2_linux_arm64.tar.gz"
+      sha256 "0dd37c3df2733b0d500a50798582eaa121b1bc9ef1f1b8179d015f2256206ff7"
       define_method(:install) do
         bin.install "qm"
         bash_completion.install "completions/qm.bash" => "qm"
